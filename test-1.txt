@@ -216,8 +216,8 @@ String hotelName;
 Floor floor;
 
 public void getHotel(){
-
-
+sop("" +hotelId);
+sop(" " +hotelName);
 floor.getfloorDetails();
 
 }
@@ -230,6 +230,9 @@ String floorName;
 Room room;
 
 public void getFoolrDetails(){
+sop("" +floorid);
+
+
 
 room.getRoomDetails();
 }
@@ -243,6 +246,7 @@ String roomName;
 
 
 public void getRoomDetails(){
+sop("  "  +roomId);
 
 }
 }
@@ -289,5 +293,3 @@ h.gethotelDetails();
 
 
 
-
-3)
