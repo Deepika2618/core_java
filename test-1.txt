@@ -1,0 +1,293 @@
+1)Explain the constructor chaining using this() with example ? 
+-->
+
+2)Explain the defalut value assigned to the intance variables in java witha example?
+-->for integer type of variable the default value is 0, for String and others the default value is null,after the constructor is executed the all instance variable address are stored in instance memory .when the initailztaion is done the valus are stored in particuler index.
+
+class Hospital{
+Doctor doctor;
+int index;
+
+void creatDoctor(Doctor doctor){
+if (index<doctor.length){
+doctors[index++]=doctor;
+}
+}
+
+void getallDoctor(){
+for(Doctor d:doctor){
+sop("    ":"+d.doctorId);
+sop("   ":"+d.doctorName);
+}
+}
+}
+
+
+class Doctor{
+
+int doctorId;
+String doctorName;
+}
+
+class HospitalExecutor{
+
+public static void main(String[] any){
+
+Hospital h=new Hospital();
+
+Doctor d=new Doctor();
+d.doctorId=1;
+d.doctorName;"Ajay";
+
+h.createDoctor(d);
+h.getallDoctor();
+}
+}
+
+
+3)write a java program to perfrom CRUD operation in an array:
+crate an array
+Read/display
+update an element
+delete element
+
+-->class Course{
+
+String technologyNames[]=new String[15];
+int index;
+
+public boolean addTechnology(String technology){
+    boolean isTechnologyAdded=false;
+
+    if(index < technologyNames.length){ 
+
+        if(technology != null && !technology.isEmpty()){
+            technologyNames[index++]=technology;
+            isTechnologyAdded=true;
+
+        }else System.out.println(technology + " is invalid");
+
+    }else System.out.println("Course is full of technologies.......");
+
+    return isTechnologyAdded;
+}
+
+
+public void getTechnologies(){
+    System.out.println("Available technology names");
+
+    for(String technology:technologyNames)
+        System.out.println("the tech are:"+technology);
+}
+}
+
+
+
+
+class CourseExecutor {
+
+    public static void main(String[] args) {
+
+        Course course = new Course();
+
+       boolean added= course.addTechnology("Java");
+        added= course.addTechnology("Python");
+       added= course.addTechnology("C");
+      added =course.addTechnology("C++");
+       added= added= course.addTechnology("JavaScript");
+        added= course.addTechnology("HTML");
+        added= course.addTechnology("CSS");
+        added= course.addTechnology("SQL");
+        added= course.addTechnology("Spring Boot");
+        added= course.addTechnology("React JS");
+        added= course.addTechnology("Angular");
+        added= course.addTechnology("Node JS");
+        added= course.addTechnology("Django");
+        added= course.addTechnology("Machine Learning");
+        added= course.addTechnology("Data Science");
+
+        course.getTechnologies();
+    }
+}
+
+
+
+
+4)write a program to demonstrate a default constructor?
+-->class Ipl{
+int teameId;
+String teamName;
+
+
+void createTeam(){
+
+}
+}
+
+class IplExecutor{
+public static void main(String[] any){
+
+Ipl i=new Ipl();//this is the default constructor
+ 
+i.creatTeam();
+
+}
+}
+
+5) write a program using the parameterized constructoe?
+-->class Crop{
+
+int cropId;
+String cropName;
+Season season;
+
+Crop(int cropId, String cropName, Season season){
+this.cropId=cropId;
+this.cropName=cropName;
+
+}
+
+void getCropDetails(Season season){
+sop("the crop id is:"+cropId);
+sop("the crop name is:"+cropName);
+
+season.getSeasonDetails();
+}
+
+ 
+public Boolean creatCrop(Season season){
+this.season=season;
+return true;
+}
+}
+
+class Season{
+
+
+int seasonId;
+String seasonName;
+String seasonTypr;
+
+public void getSeasonDetails(){
+sop("the season id is:"+seasonId);
+sop("    "+seasonName);
+sop("    "+seasonType);
+
+
+}
+}
+
+
+class CropExecutor{
+
+public static void main(String[] any){
+
+Season.s=new Season();
+
+Crop.c=new Crop(1,"Wheat",s);
+s.seasonId=1;
+s.seasonName="kharif";
+s.seasonType="Summer";
+
+c.creatCrop(s);
+c.getCropDeatils()'
+}
+}
+
+
+6)what is constructor in java?who provid default the constructor?
+
+-->Consructors are the special type of method .which is same as the class name ,without having a return type.
+java it self provid the constructor when the class is created.
+this are the built in method provided by JVM.
+
+7)Can a constructor hav a return type? why?
+
+-->the constructor do not have a return type.becuse it is the default constructor provide by JVM .and it is same as the calss name.
+
+8)give a realword example of a has a realtion ship?
+-->Now take example as Hotel .this hotel contain more then one floor ,that floor contain rooms like that one class contain the object of another class .
+
+class Hotel{
+
+int hotelId;
+String hotelName;
+
+Floor floor;
+
+public void getHotel(){
+
+
+floor.getfloorDetails();
+
+}
+}
+
+class Floor{
+
+int florid;
+String floorName;
+Room room;
+
+public void getFoolrDetails(){
+
+room.getRoomDetails();
+}
+}
+
+
+class Room{
+
+int roomId;
+String roomName;
+
+
+public void getRoomDetails(){
+
+}
+}
+
+class HotelExecutor{
+
+public static void main (String [] any){
+
+Hotel h=new Hotel();
+h.hotelId=1;
+h.hotelName="   ";
+
+Floor f=new Floor();
+f.floorId=1;
+f.floorName="   ";
+
+
+h.floor=f;
+
+Room r=new Room();
+
+r.roomId=1;
+r.roomName="  ";
+
+f.room=r;
+
+h.gethotelDetails();
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3)
